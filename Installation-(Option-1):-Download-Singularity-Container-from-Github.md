@@ -1,8 +1,8 @@
-## Option 1 (Fastest method – Recommended): Download Singularity Container from Github
+## Option 1 (Fastest method – Recommended)
 
 **Note: Singularity must be installed on the system for this option to work. Installing Singularity on the system requires root access, but using it does not require root access. In this way you may either install singularity (if you are a local Admin) if it doesn’t exist, or request for it to be installed (if you are not a local Admin – e.g. on a High Performance Cluster).**
 
-### If Singularity is installed on the system:
+### If Singularity is installed on the system
 
 1.) Download Odyssey via git to your working directory folder
       
@@ -49,7 +49,7 @@ f. Configure Singularity
     
 g.You’re done. Start using Odyssey
 
-### If Singularity is NOT installed on the system AND you are NOT a local ADMIN:
+### If Singularity is NOT installed on the system AND you are NOT a local ADMIN
  
 1.) Either request your system admin to install Singularity for you **OR**
 2.) Install/configure Odyssey dependencies locally using Option 3
