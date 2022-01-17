@@ -15,11 +15,7 @@ Odyssey contains folders for the reference genome, the R visualisation script an
 
 The '0_DataPrepModule' directory is where the user places his or her target data that needs to be remapped and/or 'fixed' to a reference genome (to assure proper genomic positions and allele 'flippige').
 
-The '1_Target' directory is where the cleaned data from '0_DataPrepModule' is automatically put following the data being cleaned. The 'Reference' directory is where the reference data that will be used by Shapeit2/Eagle2 and Impute4/Minimac4. 
-
-The '2_Phasing' directory is where phasing scripts, logs, and phased data will be housed
-
-the '3_Impute' directory is where an imputed dosage VCF will be stored. 
+The '1_Target' directory is where the cleaned data from '0_DataPrepModule' is automatically put following the data being cleaned. The 'Reference' directory is where the reference data that will be used by Shapeit2/Eagle2 and Minimac4. 
 
 The '4_GWAS' directory is where GWAS analyses are conducted and also contains the Phenotype sub-directory where phenotype normalization may be performed. 
 
@@ -27,7 +23,7 @@ A 'SubModule' directory contains the 'PopStratModule,' which performs admixture 
 
 'Remapping_Made_Easy_Submodule, which allows for semi-autonomous genome remapping on a given dataset, and the 'HGDP_Starter-SubModule', which formats a version of the HGDP dataset for Odyssey use. 
 
-Lastly the '5_QuickResultsis' directory populates metadata collected over the range of analysis for a given imputation or GWAS project. Each imputation run and GWAS analysis are stored in discrete project folders within the main 4 directories (e.g. 1_Target, 2_Phasing, 3_Impute, and 4_GWAS).
+Lastly the '5_QuickResultsis' directory populates metadata collected over the range of analysis for a given imputation or GWAS project. Each imputation run and GWAS analysis are stored in discrete project folders within your data directories (e.g. Phasing, Impute, and GWAS).
 
 Odyssey is setup based on a pre-made downloadable Singularity container, which contains all of Odyssey's dependencies excluding GNU-Parallel (which is an optional dependency that speeds up runtime) must be configured separtely. All of Odyssey's dependencies are housed within the 'Configuration' directory.
 
