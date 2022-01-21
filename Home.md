@@ -13,7 +13,7 @@ Once Odyssey is setup, users can automate these 4 steps on a High Performance Sy
 
 Odyssey contains folders for the reference genome, the R visualisation script and a GWAS directory where . 
 
-The '0_DataPrepModule' directory is where the user places his or her target data that needs to be remapped and/or 'fixed' to a reference genome (to assure proper genomic positions and allele 'flippige').
+The 0_DataPrepCleanup creates a directory where the target data that needs to be remapped and/or 'fixed' to a reference genome (to assure proper genomic positions and allele 'flippage') is placed along with the intermediate files and input for the following imputation step.
 
 The '1_Target' directory is where the cleaned data from '0_DataPrepModule' is automatically put following the data being cleaned. The 'Reference' directory is where the reference data that will be used by Shapeit2/Eagle2 and Minimac4. 
 
