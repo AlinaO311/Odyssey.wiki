@@ -11,13 +11,15 @@ Odyssey relies primarily on the idea that the creation of imputed genomic data m
 
 Once Odyssey is setup, users can automate these 4 steps on a High Performance System (HPS) running some form of Linux or a desktop (if you are not concerned about time requirements as phasing/imputation is normally resource intensive). 
 
-Odyssey contains folders for the reference genome, the R visualisation script and a GWAS directory where . 
+The Odyssey pipeline contains folders for the reference genome, the R visualisation script and a GWAS directory where there is a script for Phenotyping dosage data. 
 
-The 0_DataPrepCleanup creates a directory where the target data that needs to be remapped and/or 'fixed' to a reference genome (to assure proper genomic positions and allele 'flippage') is placed along with the intermediate files and input for the following imputation step.
+The 0_DataPrepCleanup creates a directory where the target data that needs to be remapped and/or 'fixed' to a reference genome (to assure proper genomic positions and allele 'flippage').
 
-The '1_Target' directory is where the cleaned data from '0_DataPrepModule' is automatically put following the data being cleaned. The 'Reference' directory is where the reference data that will be used by Shapeit2/Eagle2 and Minimac4. 
+A 'TargetData' directory is created under your Data directory where the cleaned data from '0_DataPrepCleanup' is automatically put following the data being cleaned. 
 
-The '4_GWAS' directory is where GWAS analyses are conducted and also contains the Phenotype sub-directory where phenotype normalization may be performed. 
+A 'Reference' directory is also created where the reference data that will be used by Shapeit2/Eagle2 and Minimac4. 
+
+The 'GWAS' directory is where GWAS analyses are conducted and also contains the Phenotype sub-directory where phenotype normalization may be performed. 
 
 A 'SubModule' directory contains the 'PopStratModule,' which performs admixture analysis on a given dataset, 
 
